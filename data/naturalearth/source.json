@@ -1,0 +1,14 @@
+{
+  "source": "Natural Earth 110m land",
+  "url": "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip",
+  "license": "public domain",
+  "SHA256": {
+    "ne_110m_land.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "ne_110m_land.dbf": "db7cf6d2de2811df09bd7fcc6f243ab78a715b83571a0cb7b36b4e2af3297caa",
+    "ne_110m_land.prj": "3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8",
+    "ne_110m_land.README.html": "631fd1579d3da3e480c1082695508784ae295bf53b8e1248455b22bb6b6d24d2",
+    "ne_110m_land.shp": "8689e6932b8e370e2ca4587cf3ba21e460b1235db37b6ed3c172c35b4a6088de",
+    "ne_110m_land.shx": "2719254764a70262a34333581d582d503b8af5d6626e6da4eb2b5f86e7316faa",
+    "ne_110m_land.VERSION.txt": "0874a8fe36effb87780f431845b5a7d85be657f2bd998ce8eeace717860d3b78"
+  }
+}

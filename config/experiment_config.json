@@ -1,0 +1,298 @@
+{
+  "version": "standard_EMI_direct_index_v4_3_6_9months",
+  "period": [
+    1980,
+    2024
+  ],
+  "climatology": [
+    1981,
+    2010
+  ],
+  "detrend": false,
+  "leads": [
+    3,
+    6,
+    9
+  ],
+  "history": 3,
+  "EOF_variance": 0.8,
+  "groups": {
+    "EQ": [
+      "eq_sst",
+      "eq_taux",
+      "eq_d20"
+    ],
+    "EQ-NS": [
+      "eq_sst",
+      "eq_taux",
+      "eq_d20",
+      "north",
+      "south"
+    ]
+  },
+  "regions": {
+    "eq_sst": [
+      -5,
+      5,
+      120,
+      280
+    ],
+    "eq_taux": [
+      -5,
+      5,
+      120,
+      280
+    ],
+    "eq_d20": [
+      -5,
+      5,
+      120,
+      280
+    ],
+    "north": [
+      10,
+      40,
+      120,
+      280
+    ],
+    "south": [
+      -40,
+      -10,
+      120,
+      290
+    ],
+    "pattern": [
+      -20,
+      20,
+      120,
+      280
+    ]
+  },
+  "EMI_regions": {
+    "A": [
+      -10,
+      10,
+      165,
+      220
+    ],
+    "B": [
+      -15,
+      5,
+      250,
+      290
+    ],
+    "C": [
+      -10,
+      20,
+      125,
+      145
+    ]
+  },
+  "targets": [
+    "EMI",
+    "Nino3",
+    "Nino4",
+    "Nino34"
+  ],
+  "folds": [
+    {
+      "end": 1994,
+      "validation": [
+        1995,
+        1999
+      ],
+      "inner": [
+        [
+          1985,
+          1986,
+          1989
+        ],
+        [
+          1989,
+          1990,
+          1994
+        ]
+      ]
+    },
+    {
+      "end": 1999,
+      "validation": [
+        2000,
+        2004
+      ],
+      "inner": [
+        [
+          1989,
+          1990,
+          1994
+        ],
+        [
+          1994,
+          1995,
+          1999
+        ]
+      ]
+    },
+    {
+      "end": 2004,
+      "validation": [
+        2005,
+        2010
+      ],
+      "inner": [
+        [
+          1994,
+          1995,
+          1999
+        ],
+        [
+          1999,
+          2000,
+          2004
+        ]
+      ]
+    },
+    {
+      "end": 2010,
+      "validation": [
+        2011,
+        2014
+      ],
+      "inner": [
+        [
+          1994,
+          1995,
+          1999
+        ],
+        [
+          1999,
+          2000,
+          2004
+        ],
+        [
+          2004,
+          2005,
+          2010
+        ]
+      ]
+    }
+  ],
+  "test": [
+    2015,
+    2024
+  ],
+  "ridge_alpha": [
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "rf_candidates": {
+    "max_depth": [
+      3,
+      5,
+      8,
+      12,
+      null
+    ],
+    "min_samples_leaf": [
+      3,
+      5,
+      10,
+      20,
+      40
+    ],
+    "min_samples_split": [
+      2,
+      5,
+      10
+    ],
+    "max_features": [
+      "sqrt",
+      0.5,
+      1.0
+    ]
+  },
+  "rf_search": {
+    "core_candidates": 36,
+    "auxiliary_candidates": 18,
+    "screen_trees": 100,
+    "shortlist": 3,
+    "final_tree_candidates": [
+      100,
+      300,
+      500
+    ],
+    "prefer500_tolerance": 0.01,
+    "criterion": "training-only mean inner-validation RMSE; prefer500 if within1% of minimum"
+  },
+  "seeds": [
+    7,
+    21,
+    42,
+    84,
+    123
+  ],
+  "primary_seed": 42,
+  "SPCA": {
+    "source": "All retained training-ocean raw grid anomalies, three causal lags, grid standardization, cos-area metric, equal variable-block energy normalization, month encoding; not a target-leaking projection and not an EOF-PC-only approximation.",
+    "kernels": [
+      "linear",
+      "rbf"
+    ],
+    "components": [
+      1,
+      2,
+      3,
+      5,
+      8
+    ],
+    "rbf_bandwidth": "median nonzero pairwise distance of training standardized EMI",
+    "linear_rank_limit": 1,
+    "RF_hyperparameters": "Reuse corresponding EOF-RF fold-selected settings as a controlled feature-engineering comparison; kernel/dimension selected solely by inner validation."
+  },
+  "kendall": {
+    "training_end": 2010,
+    "permutations": 199,
+    "null": "Shared nonzero circular shifts of future EMI, preserving its temporal autocorrelation; approximate stationarity assumption.",
+    "FDR": "Benjamini-Yekutieli q=0.05 jointly across all input grids separately for each lead, robust to arbitrary spatial dependence.",
+    "use_for_feature_selection": false
+  },
+  "bootstrap": {
+    "repetitions": 2000,
+    "blocks": [
+      6,
+      12,
+      24
+    ],
+    "primary_block": 12
+  },
+  "permutation_repetitions": 50,
+  "pattern": "Train-only OLS on intercept + observed Nino3 + Nino4 + EMI; substitute separately forecast indices. Direct legacy RF-Field results remain auxiliary, not a new direct-field forecast.",
+  "test_awareness": "2015-2024 was inspected in previous work. All v3 choices are fixed from this plan and training-only inner validation; this remains a revised retrospective evaluation, not a fresh researcher-blind test.",
+  "figure_standard": {
+    "reference": "AGU official text/graphics guide",
+    "width_mm": 170,
+    "font": "Arial",
+    "font_pt": 8,
+    "panel_pt": 9,
+    "line_width_pt": 0.8,
+    "PNG_dpi": 600,
+    "PDF": "embedded TrueType fonts, vector text/lines; rasterized map cells only if needed",
+    "panels": "lowercase a,b,c",
+    "captions": "outside figure graphics",
+    "palette": "color-vision-friendly sequential/diverging palettes; same scale for comparable maps"
+  },
+  "extension": {
+    "new_lead": 9,
+    "inherited_leads": [
+      3,
+      6
+    ],
+    "previous_plan_sha256": "df66a8826e76c9ac744fcbe819ab5e97ce2ee1e8979b22c3c838aa268a8e0ac8",
+    "requested_change": "Add direct9month models with the identical training-only selection strategy; no retuning of3/6month models.",
+    "test_awareness": "Same previously examined2015-2024 retrospective period; user-requested9month addition is not a fresh blind test."
+  }
+}
