@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "learning_curve_same_validation_months": true,
+  "MSE_decomposition_identity": true,
+  "seed_groups_equal": true,
+  "permutation_groups_joint_PC_and_lags": true
+}

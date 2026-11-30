@@ -1,0 +1,48 @@
+{
+  "month": "198805",
+  "godas_url": "https://ftp.cpc.ncep.noaa.gov/godas/monthly/godas.M.198805.grb",
+  "ranges": [
+    [
+      0,
+      6266047
+    ],
+    [
+      39725008,
+      39921527
+    ]
+  ],
+  "sst_url": "https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/netcdf/ersst.v5.198805.nc",
+  "sha256": {
+    "198805_pot.grb": "d3e5d6fd7ff68553c58f133d99f5abf96bcdc5c32f1461f3451c4f16ab8173c6",
+    "198805_uflx.grb": "d9b60fde0c8b9413f43500726aae7ad6731ec67eb220bb7263cfeb8252d15c06",
+    "198805.nc": "1e67de8a23c35c138e835edb64fda6b69874ba42f8c9bace174a5cdd11792313"
+  },
+  "utc": "2026-11-27T10:13:48.590671+00:00",
+  "sst_units": "degree_C",
+  "sst_shape": {
+    "time": 1,
+    "lev": 1,
+    "lat": 89,
+    "lon": 180
+  },
+  "sst_min": -1.7999999523162842,
+  "sst_max": 30.52085304260254,
+  "d20_min": 6.2617924528304965,
+  "d20_max": 211.37578616352232,
+  "d20_missing": 0.030625,
+  "godas_units": "N m**-2",
+  "godas_shape": {
+    "time": 1,
+    "lat": 30,
+    "lon": 160,
+    "lat_u": 30,
+    "lon_u": 161
+  },
+  "multiple_crossings": 0,
+  "all_file_sha256": {
+    "data/raw/godas/198805_pot.grb": "d3e5d6fd7ff68553c58f133d99f5abf96bcdc5c32f1461f3451c4f16ab8173c6",
+    "data/raw/godas/198805_uflx.grb": "d9b60fde0c8b9413f43500726aae7ad6731ec67eb220bb7263cfeb8252d15c06",
+    "data/raw/sst/198805.nc": "1e67de8a23c35c138e835edb64fda6b69874ba42f8c9bace174a5cdd11792313",
+    "data/raw/godas/198805.nc": "4c50e572a1a591a040c49ada76938aa6b0b792186540f0465ad3b979685a4773"
+  }
+}

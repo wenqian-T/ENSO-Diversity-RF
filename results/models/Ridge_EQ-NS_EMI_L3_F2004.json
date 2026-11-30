@@ -1,0 +1,54 @@
+{
+  "name": "Ridge_EQ-NS_EMI_L3_F2004",
+  "kind": "Ridge",
+  "group": "EQ-NS",
+  "target": "EMI",
+  "lead": 3,
+  "train_end": 2004,
+  "validation": [
+    2005,
+    2010
+  ],
+  "params": {
+    "alpha": 100
+  },
+  "trees": null,
+  "seed": 42,
+  "training_CV_RMSE": 0.3773229160112113,
+  "training_metrics": {
+    "N": 295,
+    "ACC": 0.9140364035205425,
+    "RMSE": 0.2238788886583976,
+    "MAE": 0.17494921611797937,
+    "Bias": 1.0537710064238774e-17,
+    "StdRatio": 0.8606286665976093,
+    "PredStd": 0.4709387252444385,
+    "ObsStd": 0.5472031591815754,
+    "Slope": 0.7866459311835589,
+    "MaxError": -0.17498521750144214,
+    "MinError": 0.23677210733444842
+  },
+  "validation_metrics": {
+    "N": 69,
+    "ACC": 0.6730722167824713,
+    "RMSE": 0.4127197335070664,
+    "MAE": 0.3022616934368378,
+    "Bias": 0.0794589102031543,
+    "StdRatio": 0.6417520583669587,
+    "PredStd": 0.3511142364786249,
+    "ObsStd": 0.5471182085057764,
+    "Slope": 0.4319454805497628,
+    "MaxError": -0.3466839476302962,
+    "MinError": 0.4418319835578648
+  },
+  "features": 95,
+  "samples": 295,
+  "PC_counts": {
+    "eq_sst": 2,
+    "eq_taux": 8,
+    "eq_d20": 3,
+    "north": 10,
+    "south": 8
+  },
+  "plan_sha256": "df66a8826e76c9ac744fcbe819ab5e97ce2ee1e8979b22c3c838aa268a8e0ac8"
+}

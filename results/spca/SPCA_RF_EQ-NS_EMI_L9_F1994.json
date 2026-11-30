@@ -1,0 +1,49 @@
+{
+  "name": "SPCA_RF_EQ-NS_EMI_L9_F1994",
+  "group": "EQ-NS",
+  "lead": 9,
+  "train_end": 1994,
+  "kernel": "linear",
+  "components": 1,
+  "raw_features": 34994,
+  "EOF_features": 95,
+  "effective_rank": 1,
+  "bandwidth": null,
+  "params": {
+    "max_depth": null,
+    "min_samples_leaf": 40,
+    "min_samples_split": 5,
+    "max_features": 0.5
+  },
+  "trees": 500,
+  "inner_CV_RMSE": 0.5634916673524787,
+  "training_metrics": {
+    "N": 169,
+    "ACC": 0.4014978747192735,
+    "RMSE": 0.43594596170692873,
+    "MAE": 0.34332146306421263,
+    "Bias": -1.1838741177032679e-05,
+    "StdRatio": 0.35860168444202706,
+    "PredStd": 0.17050616146768532,
+    "ObsStd": 0.4754750712701965,
+    "Slope": 0.14397781417422545,
+    "MaxError": -0.7424018526024647,
+    "MinError": 1.1805099890325397
+  },
+  "validation_metrics": {
+    "N": 51,
+    "ACC": 0.6148296816546841,
+    "RMSE": 0.7282515769226782,
+    "MAE": 0.5976830460504743,
+    "Bias": 0.5527563892108046,
+    "StdRatio": 0.3107669291482582,
+    "PredStd": 0.17432547455622638,
+    "ObsStd": 0.5609524637451386,
+    "Slope": 0.19106873211702738,
+    "MaxError": -0.3339171732359827,
+    "MinError": 1.4630073335238756
+  },
+  "selected_without_outer_validation": true,
+  "linear_kernel_max_effective_rank": 1,
+  "plan_sha256": "23a21fb4f98f49758dc0b64ce02bb31c3deb9dc9bd3d287dfdc45b25f816cbf0"
+}

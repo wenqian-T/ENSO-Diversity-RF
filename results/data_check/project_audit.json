@@ -1,0 +1,162 @@
+{
+  "status": "passed",
+  "existing_files": 3775,
+  "processed_fields": [
+    {
+      "variable": "eq_sst",
+      "path": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-27\\ai-3\\work\\ENSO_AI_Project\\data\\processed\\eq_sst.nc",
+      "sha256": "372e6e013ee4e4af7c76a2b0071d738880d82d14ca72bbc5e490049a7fcea78d",
+      "shape": [
+        540,
+        5,
+        81
+      ],
+      "time_start": "1980-01-01 00:00:00",
+      "time_end": "2024-12-01 00:00:00",
+      "continuous": true,
+      "lat_min": -4.0,
+      "lat_max": 4.0,
+      "lon_min": 120.0,
+      "lon_max": 280.0,
+      "NaN": 3240,
+      "Inf": 0,
+      "units_from_source": "degree_C",
+      "climatology": "1981-2010 monthly means removed",
+      "linear_trend_removed": false
+    },
+    {
+      "variable": "eq_taux",
+      "path": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-27\\ai-3\\work\\ENSO_AI_Project\\data\\processed\\eq_taux.nc",
+      "sha256": "908ddc1c6fdeb29bf54ca94415a3525fff8110276382dc8f9294e157c159f4ea",
+      "shape": [
+        540,
+        30,
+        161
+      ],
+      "time_start": "1980-01-01 00:00:00",
+      "time_end": "2024-12-01 00:00:00",
+      "continuous": true,
+      "lat_min": -4.736000000000271,
+      "lat_max": 4.920999999999732,
+      "lon_min": 120.0,
+      "lon_max": 280.0,
+      "NaN": 108000,
+      "Inf": 0,
+      "units_from_source": "N m-2",
+      "climatology": "1981-2010 monthly means removed",
+      "linear_trend_removed": false
+    },
+    {
+      "variable": "eq_d20",
+      "path": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-27\\ai-3\\work\\ENSO_AI_Project\\data\\processed\\eq_d20.nc",
+      "sha256": "7d52699f39891a63ea3628b706b50bb3b2451c7ddffea0e1f94688de05890f09",
+      "shape": [
+        540,
+        30,
+        160
+      ],
+      "time_start": "1980-01-01 00:00:00",
+      "time_end": "2024-12-01 00:00:00",
+      "continuous": true,
+      "lat_min": -4.903000000000272,
+      "lat_max": 4.75399999999973,
+      "lon_min": 120.5,
+      "lon_max": 279.5,
+      "NaN": 89785,
+      "Inf": 0,
+      "units_from_source": "m",
+      "climatology": "1981-2010 monthly means removed",
+      "linear_trend_removed": false
+    },
+    {
+      "variable": "north",
+      "path": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-27\\ai-3\\work\\ENSO_AI_Project\\data\\processed\\north.nc",
+      "sha256": "f1425c13108990d7d7b00e6f815fbe259e477b22e0b4e87a7351f260bc6cbc7c",
+      "shape": [
+        540,
+        7,
+        40
+      ],
+      "time_start": "1980-01-01 00:00:00",
+      "time_end": "2024-12-01 00:00:00",
+      "continuous": true,
+      "lat_min": 22.0,
+      "lat_max": 34.0,
+      "lon_min": 176.0,
+      "lon_max": 254.0,
+      "NaN": 9180,
+      "Inf": 0,
+      "units_from_source": "degree_C",
+      "climatology": "1981-2010 monthly means removed",
+      "linear_trend_removed": false
+    },
+    {
+      "variable": "south",
+      "path": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-27\\ai-3\\work\\ENSO_AI_Project\\data\\processed\\south.nc",
+      "sha256": "3efa95a99997dbc888a48c87985951bd8fa9aca4f575bb2082d1e8e22c283623",
+      "shape": [
+        540,
+        7,
+        40
+      ],
+      "time_start": "1980-01-01 00:00:00",
+      "time_end": "2024-12-01 00:00:00",
+      "continuous": true,
+      "lat_min": -34.0,
+      "lat_max": -22.0,
+      "lon_min": 176.0,
+      "lon_max": 254.0,
+      "NaN": 0,
+      "Inf": 0,
+      "units_from_source": "degree_C",
+      "climatology": "1981-2010 monthly means removed",
+      "linear_trend_removed": false
+    },
+    {
+      "variable": "target",
+      "path": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-27\\ai-3\\work\\ENSO_AI_Project\\data\\processed\\target.nc",
+      "sha256": "70b105f83354330b6b25c06b01dfd0bff01529782b07374e6b61fc7e34e5b95d",
+      "shape": [
+        540,
+        21,
+        81
+      ],
+      "time_start": "1980-01-01 00:00:00",
+      "time_end": "2024-12-01 00:00:00",
+      "continuous": true,
+      "lat_min": -20.0,
+      "lat_max": 20.0,
+      "lon_min": 120.0,
+      "lon_max": 280.0,
+      "NaN": 40500,
+      "Inf": 0,
+      "units_from_source": "degree_C",
+      "climatology": "1981-2010 monthly means removed",
+      "linear_trend_removed": false
+    }
+  ],
+  "raw_global_ERSST_months": 540,
+  "raw_global_bytes": 79626348,
+  "EMI_full_coverage": true,
+  "EOF_area_metric": "cos(latitude), implemented by sqrt(cos(latitude)) multiplying anomaly matrix",
+  "previous_PC_standardization": "No PC whitening in previous field models; new per-fold PC standardization required.",
+  "coordinate_alignment": "Times match. SST and GODAS grids differ intentionally; keep separate grids and concatenate features by time, do not align spatially.",
+  "reuse": [
+    "540 complete global ERSST files",
+    "equatorial GODAS anomaly fields and source climatology",
+    "validated D20 derivation and missing-data policy",
+    "old RF-Field predictions as retrospective auxiliary comparison only"
+  ],
+  "new_work": [
+    "full standard EMI from A/B/C boxes, B extends to 70W",
+    "north10-40N and south10-40S wider SST domains",
+    "new training cutoffs1994/1999/2004/2010 and nested-only hyperparameter selection",
+    "single-output EMI and three independent Nino index forecasts",
+    "fold-local raw-field linear/RBF HSIC-SPCA",
+    "Kendall lag maps with autocorrelation-aware nulls and spatial FDR",
+    "index-driven SST pattern reconstruction",
+    "12 new journal-style figures and DOCX/Markdown/XLSX"
+  ],
+  "prior_test_awareness": "2015-2024 was inspected previously; this is a revised retrospective holdout evaluation, not a new researcher-blind test.",
+  "old_source_files_modified": false
+}

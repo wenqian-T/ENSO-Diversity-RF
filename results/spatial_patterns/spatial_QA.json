@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "train_only_regression": true,
+  "design_condition": 8.382112997329786,
+  "mask_legacy_matches": true,
+  "legacy_new_SST_max_difference": 9.5367431640625e-06,
+  "not_direct_RF_field_prediction": true
+}

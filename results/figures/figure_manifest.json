@@ -1,0 +1,176 @@
+[
+  {
+    "number": 1,
+    "name": "regions_workflow",
+    "file": "Figure01_regions_workflow",
+    "width_mm": 170,
+    "height_mm": 122.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "config/experiment_config.json",
+      "data/naturalearth/"
+    ]
+  },
+  {
+    "number": 2,
+    "name": "subtropical_EOF",
+    "file": "Figure02_subtropical_EOF",
+    "width_mm": 170,
+    "height_mm": 145.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/eof/north.nc",
+      "results/eof/south.nc"
+    ]
+  },
+  {
+    "number": 3,
+    "name": "EMI_prediction_skill",
+    "file": "Figure03_EMI_prediction_skill",
+    "width_mm": 170,
+    "height_mm": 180.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/metrics/index_metrics.csv"
+    ]
+  },
+  {
+    "number": 4,
+    "name": "joint_information_gain",
+    "file": "Figure04_joint_information_gain",
+    "width_mm": 170,
+    "height_mm": 100.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/metrics/bootstrap_intervals.csv"
+    ]
+  },
+  {
+    "number": 5,
+    "name": "EMI_time_series",
+    "file": "Figure05_EMI_time_series",
+    "width_mm": 170,
+    "height_mm": 155.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/predictions/*EMI*test.npz"
+    ]
+  },
+  {
+    "number": 6,
+    "name": "EMI_amplitude_bias",
+    "file": "Figure06_EMI_amplitude_bias",
+    "width_mm": 170,
+    "height_mm": 185.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/predictions/*EMI*test.npz",
+      "results/metrics/index_metrics.csv"
+    ]
+  },
+  {
+    "number": 7,
+    "name": "learning_curves",
+    "file": "Figure07_learning_curves",
+    "width_mm": 170,
+    "height_mm": 85.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/diagnostics/learning_curve.csv"
+    ]
+  },
+  {
+    "number": 8,
+    "name": "RF_hyperparameter_profiles",
+    "file": "Figure08_RF_hyperparameter_profiles",
+    "width_mm": 170,
+    "height_mm": 204.99999999999997,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/diagnostics/hyperparameter_search.csv"
+    ]
+  },
+  {
+    "number": 9,
+    "name": "group_permutation_importance",
+    "file": "Figure09_group_permutation_importance",
+    "width_mm": 170,
+    "height_mm": 82.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/diagnostics/permutation_importance.csv"
+    ]
+  },
+  {
+    "number": 10,
+    "name": "Kendall_SPCA_patterns",
+    "file": "Figure10_Kendall_SPCA_patterns",
+    "width_mm": 170,
+    "height_mm": 110.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/spca/kendall_*.nc",
+      "results/spca/*F2010.joblib"
+    ]
+  },
+  {
+    "number": 11,
+    "name": "index_driven_SST_patterns",
+    "file": "Figure11_index_driven_SST_patterns",
+    "width_mm": 170,
+    "height_mm": 165.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/spatial_patterns/pattern_predictions.nc",
+      "data/sst_pacific_anomaly.nc"
+    ]
+  },
+  {
+    "number": 12,
+    "name": "spatial_prediction_skill",
+    "file": "Figure12_spatial_prediction_skill",
+    "width_mm": 170,
+    "height_mm": 155.0,
+    "font": "Arial",
+    "minimum_label_font_pt": 8,
+    "PNG_dpi": 600,
+    "PDF_fonttype": 42,
+    "sources": [
+      "results/spatial_patterns/spatial_skill.nc",
+      "results/spatial_patterns/field_metrics.csv"
+    ]
+  }
+]

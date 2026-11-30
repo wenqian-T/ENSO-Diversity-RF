@@ -1,0 +1,57 @@
+{
+  "name": "RF_EQ-NS_Nino3_L6_F1999",
+  "kind": "RF",
+  "group": "EQ-NS",
+  "target": "Nino3",
+  "lead": 6,
+  "train_end": 1999,
+  "validation": [
+    2000,
+    2004
+  ],
+  "params": {
+    "min_samples_split": 10,
+    "min_samples_leaf": 3,
+    "max_features": "sqrt",
+    "max_depth": null
+  },
+  "trees": 500,
+  "seed": 42,
+  "training_CV_RMSE": 0.8820468379342654,
+  "training_metrics": {
+    "N": 232,
+    "ACC": 0.9694653262341055,
+    "RMSE": 0.35851064108841263,
+    "MAE": 0.2650948854835089,
+    "Bias": 0.003971637699582135,
+    "StdRatio": 0.7239658040985054,
+    "PredStd": 0.7479414308653146,
+    "ObsStd": 1.033117070766435,
+    "Slope": 0.7018597444526943,
+    "MaxError": -0.9864541487303606,
+    "MinError": 0.8026436433415403
+  },
+  "validation_metrics": {
+    "N": 54,
+    "ACC": 0.18153834647944292,
+    "RMSE": 0.618036006701994,
+    "MAE": 0.4786915291881801,
+    "Bias": -0.029978274199759892,
+    "StdRatio": 0.8230654736655578,
+    "PredStd": 0.4327303727202933,
+    "ObsStd": 0.5257544953174986,
+    "Slope": 0.14941794513356482,
+    "MaxError": -0.28784405973077676,
+    "MinError": 0.2868379112659726
+  },
+  "features": 92,
+  "samples": 232,
+  "PC_counts": {
+    "eq_sst": 2,
+    "eq_taux": 7,
+    "eq_d20": 3,
+    "north": 10,
+    "south": 8
+  },
+  "plan_sha256": "df66a8826e76c9ac744fcbe819ab5e97ce2ee1e8979b22c3c838aa268a8e0ac8"
+}

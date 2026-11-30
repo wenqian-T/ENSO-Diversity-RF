@@ -1,0 +1,338 @@
+[
+  {
+    "file": "Figure01_regions_workflow.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 122.00000372992622,
+    "PNG_pixels": [
+      4015,
+      2881
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/HCPZYZ+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/DLQPXG+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure02_subtropical_EOF.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 144.99999949137367,
+    "PNG_pixels": [
+      4015,
+      3425
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/HAFFDY+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/TKRJGJ+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure03_EMI_prediction_skill.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 179.99999491373697,
+    "PNG_pixels": [
+      4015,
+      4251
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/GXMTVH+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/DZFEAV+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure04_joint_information_gain.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 100.00000076293945,
+    "PNG_pixels": [
+      4015,
+      2362
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/CGNQVW+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/CYMWEP+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure05_EMI_time_series.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 155.00000279744467,
+    "PNG_pixels": [
+      4015,
+      3661
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/XABBHN+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/CDAXKB+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure06_EMI_amplitude_bias.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 184.99999118381075,
+    "PNG_pixels": [
+      4015,
+      4370
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/CTONGA+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/GADJQM+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure07_learning_curves.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 85.00000118679469,
+    "PNG_pixels": [
+      4015,
+      2007
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/GHCLEZ+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/CDAXKB+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure08_RF_hyperparameter_profiles.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 204.99999779595268,
+    "PNG_pixels": [
+      4015,
+      4842
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/BAGDDW+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/DHSIAD+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure09_group_permutation_importance.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 82.00000127156575,
+    "PNG_pixels": [
+      4015,
+      1937
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/CEQCTN+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/BWRGIX+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure10_Kendall_SPCA_patterns.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 110.0000040690104,
+    "PNG_pixels": [
+      4015,
+      2598
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/DBPCCV+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/GCIQNQ+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure11_index_driven_SST_patterns.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 164.99999533759222,
+    "PNG_pixels": [
+      4015,
+      3897
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/EHQNVH+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/WKBEOU+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Figure12_spatial_prediction_skill.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 155.00000279744467,
+    "PNG_pixels": [
+      4015,
+      3661
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/FFMTCG+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/FEIENY+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Supplement_S2_Kendall.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 155.00000279744467,
+    "PNG_pixels": [
+      4015,
+      3661
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/FPTBXY+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/CAJFYQ+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  },
+  {
+    "file": "Supplement_S3_SPCA.pdf",
+    "width_mm": 170.00000237358938,
+    "height_mm": 155.00000279744467,
+    "PNG_pixels": [
+      4015,
+      3661
+    ],
+    "PNG_dpi": [
+      599.9988,
+      599.9988
+    ],
+    "outside_characters": "",
+    "fonts": [
+      {
+        "font": "/BHRLYD+ArialMT",
+        "embedded": true
+      },
+      {
+        "font": "/CAJFYQ+Arial-BoldMT",
+        "embedded": true
+      }
+    ]
+  }
+]

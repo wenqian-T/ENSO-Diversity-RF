@@ -1,0 +1,80 @@
+[
+  {
+    "variable": "eq_sst",
+    "months": 540,
+    "dimensions": {
+      "time": 540,
+      "lat": 5,
+      "lon": 81
+    },
+    "min": 18.231395721435547,
+    "max": 30.85480308532715,
+    "missing_fraction": 0.014814814814814815,
+    "units": "degree_C"
+  },
+  {
+    "variable": "north",
+    "months": 540,
+    "dimensions": {
+      "time": 540,
+      "lat": 7,
+      "lon": 40
+    },
+    "min": 12.087220191955566,
+    "max": 33.108154296875,
+    "missing_fraction": 0.060714285714285714,
+    "units": "degree_C"
+  },
+  {
+    "variable": "south",
+    "months": 540,
+    "dimensions": {
+      "time": 540,
+      "lat": 7,
+      "lon": 40
+    },
+    "min": 14.117114067077637,
+    "max": 28.82774543762207,
+    "missing_fraction": 0.0,
+    "units": "degree_C"
+  },
+  {
+    "variable": "target",
+    "months": 540,
+    "dimensions": {
+      "time": 540,
+      "lat": 21,
+      "lon": 81
+    },
+    "min": 15.827812194824219,
+    "max": 31.62396240234375,
+    "missing_fraction": 0.04409171075837742,
+    "units": "degree_C"
+  },
+  {
+    "variable": "eq_taux",
+    "months": 540,
+    "dimensions": {
+      "time": 540,
+      "lat": 30,
+      "lon": 161
+    },
+    "min": -0.19220000505447388,
+    "max": 0.1534000039100647,
+    "missing_fraction": 0.041407867494824016,
+    "units": "N m-2"
+  },
+  {
+    "variable": "eq_d20",
+    "months": 540,
+    "dimensions": {
+      "time": 540,
+      "lat": 30,
+      "lon": 160
+    },
+    "min": 5.0,
+    "max": 244.90504455566406,
+    "missing_fraction": 0.034639274691358024,
+    "units": "m"
+  }
+]

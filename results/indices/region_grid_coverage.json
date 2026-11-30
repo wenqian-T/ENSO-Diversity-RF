@@ -1,0 +1,80 @@
+[
+  {
+    "region": "A",
+    "latitude": [
+      -10.0,
+      10.0
+    ],
+    "longitude": [
+      166.0,
+      220.0
+    ],
+    "ocean_cells": 308,
+    "area_weight_sum": 306.12694528645443
+  },
+  {
+    "region": "B",
+    "latitude": [
+      -14.0,
+      4.0
+    ],
+    "longitude": [
+      250.0,
+      290.0
+    ],
+    "ocean_cells": 165,
+    "area_weight_sum": 163.4729071860669
+  },
+  {
+    "region": "C",
+    "latitude": [
+      -10.0,
+      20.0
+    ],
+    "longitude": [
+      126.0,
+      144.0
+    ],
+    "ocean_cells": 150,
+    "area_weight_sum": 147.38184463666488
+  },
+  {
+    "region": "Nino3",
+    "latitude": [
+      -4.0,
+      4.0
+    ],
+    "longitude": [
+      210.0,
+      270.0
+    ],
+    "ocean_cells": 155,
+    "area_weight_sum": 154.81120239129305
+  },
+  {
+    "region": "Nino4",
+    "latitude": [
+      -4.0,
+      4.0
+    ],
+    "longitude": [
+      160.0,
+      210.0
+    ],
+    "ocean_cells": 130,
+    "area_weight_sum": 129.84165361850384
+  },
+  {
+    "region": "Nino34",
+    "latitude": [
+      -4.0,
+      4.0
+    ],
+    "longitude": [
+      190.0,
+      240.0
+    ],
+    "ocean_cells": 130,
+    "area_weight_sum": 129.84165361850384
+  }
+]

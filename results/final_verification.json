@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "checks": {
+    "locked_models_unchanged": 240,
+    "inherited_models_and_forecast_arrays_unchanged": {
+      "model_sha256": 160,
+      "inherited_prediction_sha256": 300,
+      "unchanged_transform_sha256": 12
+    },
+    "global_SST_files": 540,
+    "EOF_folds_and_scalers": 6,
+    "standard_EMI_complete_B_to70W": true,
+    "prediction_metric_rows_recomputed": 234,
+    "new9month_final_model_inference_matches": 18,
+    "matched_initialization_and_target_evaluations": 156,
+    "all_outer_fold_labels_purged": true,
+    "paired_bootstrap_intervals_reproduced": 432,
+    "SPCA_orthogonality_rank_and_components": 24,
+    "earlier9month_field_forecasts_reused_with_explicit_version_labels": 2,
+    "publication_graphics_technical_and_visual_QA": 14,
+    "report_pages": {
+      "main_text": 8,
+      "references": 1,
+      "figure_appendix": 10,
+      "total": 19
+    },
+    "report_original_vector_figures_restored": 14,
+    "body_format": "12pt; 1.5 line spacing; A4;170mm figure insertion"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xarray": "2026.9.0",
+    "netCDF4": "1.7.5.1.post1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "cartopy": "0.26.0",
+    "python-docx": "1.2.0",
+    "pypdf": "6.21.4",
+    "pypdfium2": "5.13.0"
+  },
+  "scientific_scope": "Retrospective standard EMI experiment; no model refit during this audit",
+  "limitations": "Previously examined test period; fixed-model, pointwise bootstrap CIs; finite circular-shift resolution; no causal attribution from permutation/correlation."
+}

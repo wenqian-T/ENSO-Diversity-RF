@@ -1,0 +1,13 @@
+train_end,lead,monthly_samples,lag1,Neff_mean,Neff_AR1,positive_lags,interpretation
+1994,3,175,0.9229624879075329,12.360071454683377,7.010830788931135,23,"mean-estimation approximation, not exact independent model-training samples"
+1994,6,172,0.9229624879075329,12.148184515460233,6.890645118263744,23,"mean-estimation approximation, not exact independent model-training samples"
+1999,3,235,0.9411324836691404,12.49352740313481,7.126698694775925,28,"mean-estimation approximation, not exact independent model-training samples"
+1999,6,232,0.9411324836691404,12.334035563945855,7.03571956250219,28,"mean-estimation approximation, not exact independent model-training samples"
+2004,3,295,0.942103009604256,13.619617776095927,8.794390453174168,31,"mean-estimation approximation, not exact independent model-training samples"
+2004,6,292,0.942103009604256,13.481113188542409,8.704955973989346,31,"mean-estimation approximation, not exact independent model-training samples"
+2010,3,367,0.9376634422407166,18.949532087276136,11.80675456786314,33,"mean-estimation approximation, not exact independent model-training samples"
+2010,6,364,0.9376634422407166,18.7946312800232,11.710241587744369,33,"mean-estimation approximation, not exact independent model-training samples"
+1994,9,169,0.9229624879075329,11.93629757623709,6.770459447596353,23,"mean-estimation approximation, not exact independent model-training samples"
+1999,9,229,0.9411324836691404,12.1745437247569,6.944740430228455,28,"mean-estimation approximation, not exact independent model-training samples"
+2004,9,289,0.942103009604256,13.342608600988893,8.615521494804524,31,"mean-estimation approximation, not exact independent model-training samples"
+2010,9,361,0.9376634422407166,18.63973047277026,11.613728607625596,33,"mean-estimation approximation, not exact independent model-training samples"

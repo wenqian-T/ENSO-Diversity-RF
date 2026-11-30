@@ -1,0 +1,278 @@
+{
+  "status": "passed",
+  "method": "Remove Word raster figure draw and merge original PDF at identical bounding box; captions/text unchanged",
+  "original_figure_PDFs": 14,
+  "text_and_lines": "vector, embedded TrueType fonts",
+  "grid_color_cells": "rasterized600dpi",
+  "DOCX_images": "original600dpiPNG",
+  "placements": [
+    {
+      "page": 4,
+      "figure": "Figure04_joint_information_gain",
+      "bbox_points": [
+        56.7,
+        220.34,
+        538.52,
+        503.78999999999996
+      ],
+      "scale": [
+        0.9998552287582271,
+        0.9999486111112306
+      ]
+    },
+    {
+      "page": 5,
+      "figure": "Figure10_Kendall_SPCA_patterns",
+      "bbox_points": [
+        56.7,
+        332.08,
+        538.5500000000001,
+        643.87
+      ],
+      "scale": [
+        0.999917483660188,
+        0.9999325757577273
+      ]
+    },
+    {
+      "page": 6,
+      "figure": "Figure07_learning_curves",
+      "bbox_points": [
+        56.7,
+        290.83,
+        538.52,
+        531.68
+      ],
+      "scale": [
+        0.9998552287582271,
+        0.9996062091501765
+      ]
+    },
+    {
+      "page": 7,
+      "figure": "Figure09_group_permutation_importance",
+      "bbox_points": [
+        56.7,
+        315.05,
+        538.52,
+        547.5
+      ],
+      "scale": [
+        0.9998552287582271,
+        1.0000389566395222
+      ]
+    },
+    {
+      "page": 10,
+      "figure": "Figure01_regions_workflow",
+      "bbox_points": [
+        56.7,
+        394.5,
+        538.54,
+        740.25
+      ],
+      "scale": [
+        0.9998967320262009,
+        0.9997780054646062
+      ]
+    },
+    {
+      "page": 11,
+      "figure": "Figure02_subtropical_EOF",
+      "bbox_points": [
+        56.7,
+        329.2,
+        538.5500000000001,
+        740.24
+      ],
+      "scale": [
+        0.999917483660188,
+        1.0000398467434024
+      ]
+    },
+    {
+      "page": 12,
+      "figure": "Figure03_EMI_prediction_skill",
+      "bbox_points": [
+        56.7,
+        230.07,
+        538.5500000000001,
+        740.24
+      ],
+      "scale": [
+        0.999917483660188,
+        0.9998702160494629
+      ]
+    },
+    {
+      "page": 13,
+      "figure": "Figure05_EMI_time_series",
+      "bbox_points": [
+        56.7,
+        300.88,
+        538.5500000000001,
+        740.25
+      ],
+      "scale": [
+        0.999917483660188,
+        0.9999998207884337
+      ]
+    },
+    {
+      "page": 14,
+      "figure": "Figure06_EMI_amplitude_bias",
+      "bbox_points": [
+        56.7,
+        215.8,
+        538.5500000000001,
+        740.25
+      ],
+      "scale": [
+        0.999917483660188,
+        1.000077327327323
+      ]
+    },
+    {
+      "page": 15,
+      "figure": "Figure08_RF_hyperparameter_profiles",
+      "bbox_points": [
+        56.7,
+        159.15,
+        538.5500000000001,
+        740.25
+      ],
+      "scale": [
+        0.999917483660188,
+        0.9999959349593918
+      ]
+    },
+    {
+      "page": 16,
+      "figure": "Figure11_index_driven_SST_patterns",
+      "bbox_points": [
+        56.7,
+        272.56,
+        538.5500000000001,
+        740.25
+      ],
+      "scale": [
+        0.999917483660188,
+        0.9999432659932037
+      ]
+    },
+    {
+      "page": 17,
+      "figure": "Figure12_spatial_prediction_skill",
+      "bbox_points": [
+        56.7,
+        300.88,
+        538.5500000000001,
+        740.25
+      ],
+      "scale": [
+        0.999917483660188,
+        0.9999998207884337
+      ]
+    },
+    {
+      "page": 18,
+      "figure": "Supplement_S2_Kendall",
+      "bbox_points": [
+        56.7,
+        300.88,
+        538.5500000000001,
+        740.25
+      ],
+      "scale": [
+        0.999917483660188,
+        0.9999998207884337
+      ]
+    },
+    {
+      "page": 19,
+      "figure": "Supplement_S3_SPCA",
+      "bbox_points": [
+        56.7,
+        300.88,
+        538.5500000000001,
+        740.25
+      ],
+      "scale": [
+        0.999917483660188,
+        0.9999998207884337
+      ]
+    }
+  ],
+  "pixel_regression": [
+    {
+      "page": 4,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 4.00498297998298
+    },
+    {
+      "page": 5,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 6.365351806985665
+    },
+    {
+      "page": 6,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 6.689918217710096
+    },
+    {
+      "page": 7,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 9.938776428250112
+    },
+    {
+      "page": 10,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 10.887471484624509
+    },
+    {
+      "page": 11,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 6.730926844270172
+    },
+    {
+      "page": 12,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 5.757727013727013
+    },
+    {
+      "page": 13,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 6.990681119754154
+    },
+    {
+      "page": 14,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 16.03378184970166
+    },
+    {
+      "page": 15,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 6.280210808006335
+    },
+    {
+      "page": 16,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 7.982040555950728
+    },
+    {
+      "page": 17,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 7.582550057620282
+    },
+    {
+      "page": 18,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 5.848758162873332
+    },
+    {
+      "page": 19,
+      "outside_figure_mean_absolute_pixel_change": 0.0,
+      "inside_figure_mean_absolute_pixel_change": 5.8391295736099105
+    }
+  ]
+}

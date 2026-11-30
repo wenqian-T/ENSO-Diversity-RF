@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "new_lead": 9,
+  "inherited_checks": {
+    "model_sha256": 160,
+    "inherited_prediction_sha256": 300,
+    "unchanged_transform_sha256": 12
+  },
+  "plan_sha256": "23a21fb4f98f49758dc0b64ce02bb31c3deb9dc9bd3d287dfdc45b25f816cbf0"
+}

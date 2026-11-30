@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "report_pages_inspected": 19,
+  "main_text_pages": 8,
+  "figures_inspected": 14,
+  "Excel_sheets_inspected": 14,
+  "Excel_formula_error_matches": 0,
+  "figure_export": "170mm;8pt labels;600dpiPNG;embedded-fontPDF",
+  "report_PDF": "Original14figurePDFs embedded; outside-figure pixel regression unchanged"
+}

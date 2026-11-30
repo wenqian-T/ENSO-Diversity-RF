@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "metrics_rows": 234,
+  "monthly_prediction_rows": 40560,
+  "bootstrap_rows": 432,
+  "all_models_match_date_and_target": true,
+  "climatology_ACC_NA": true,
+  "locked_models_unchanged": true,
+  "inherited_leads": [
+    3,
+    6
+  ],
+  "new_lead": 9
+}

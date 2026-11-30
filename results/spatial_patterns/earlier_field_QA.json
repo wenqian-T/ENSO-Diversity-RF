@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "version": "Original-v1, distinct from preceding-v2 field reanalysis",
+  "source_forecasts": [
+    {
+      "source": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-27\\ai-3\\work\\ENSO_AI_Project\\results\\predictions\\RF_CTL_L9_test.npz",
+      "archived": "source_archive/legacy_initial/results/predictions/RF_CTL_L9_test.npz",
+      "sha256": "5419c06aff626ab512b2be0e038e7233bf256f316bd7059c4581bd9dd010c388"
+    },
+    {
+      "source": "C:\\Users\\Lenovo\\Documents\\Codex\\2026-11-27\\ai-3\\work\\ENSO_AI_Project\\results\\predictions\\RF_NS_SUB_L9_test.npz",
+      "archived": "source_archive/legacy_initial/results/predictions/RF_NS_SUB_L9_test.npz",
+      "sha256": "49b04be7705a2f2f97b7f733c6c7404502761e299ed047a183c71652e89ed2db"
+    }
+  ],
+  "SST_max_difference": 9.5367431640625e-06,
+  "same_native_mask": true,
+  "same_init_and_target_months": true,
+  "retrained": false,
+  "interpretation": "Auxiliary archive reuse only; not a controlled method comparison against current3/6/9index models."
+}

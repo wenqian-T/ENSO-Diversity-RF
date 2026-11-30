@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "scipy_tau_b_equivalence": true,
+  "temporal_null": "circular shifts",
+  "primary_spatial_correction": "BY-FDR q0.05",
+  "null_resolution": 0.005,
+  "used_test_labels": false
+}

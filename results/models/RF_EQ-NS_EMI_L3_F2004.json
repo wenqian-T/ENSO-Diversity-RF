@@ -1,0 +1,57 @@
+{
+  "name": "RF_EQ-NS_EMI_L3_F2004",
+  "kind": "RF",
+  "group": "EQ-NS",
+  "target": "EMI",
+  "lead": 3,
+  "train_end": 2004,
+  "validation": [
+    2005,
+    2010
+  ],
+  "params": {
+    "min_samples_split": 2,
+    "min_samples_leaf": 3,
+    "max_features": 1.0,
+    "max_depth": 8
+  },
+  "trees": 500,
+  "seed": 42,
+  "training_CV_RMSE": 0.369426605849246,
+  "training_metrics": {
+    "N": 295,
+    "ACC": 0.9842164885861626,
+    "RMSE": 0.10643264332373173,
+    "MAE": 0.08266116761888173,
+    "Bias": 0.002286232239178439,
+    "StdRatio": 0.9036184215991441,
+    "PredStd": 0.49446285499372034,
+    "ObsStd": 0.5472031591815754,
+    "Slope": 0.8893561499280803,
+    "MaxError": -0.22964106003630236,
+    "MinError": 0.21658955831694104
+  },
+  "validation_metrics": {
+    "N": 69,
+    "ACC": 0.7506385580345734,
+    "RMSE": 0.38600347279662356,
+    "MAE": 0.29168117576000424,
+    "Bias": 0.1348018064036295,
+    "StdRatio": 0.727995568985284,
+    "PredStd": 0.39829963150337194,
+    "ObsStd": 0.5471182085057764,
+    "Slope": 0.5464615441586722,
+    "MaxError": -0.44184747659243007,
+    "MinError": 0.49937237027341597
+  },
+  "features": 95,
+  "samples": 295,
+  "PC_counts": {
+    "eq_sst": 2,
+    "eq_taux": 8,
+    "eq_d20": 3,
+    "north": 10,
+    "south": 8
+  },
+  "plan_sha256": "df66a8826e76c9ac744fcbe819ab5e97ce2ee1e8979b22c3c838aa268a8e0ac8"
+}

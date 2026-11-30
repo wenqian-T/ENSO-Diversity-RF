@@ -1,0 +1,54 @@
+{
+  "name": "Ridge_EQ-NS_Nino4_L6_F2010",
+  "kind": "Ridge",
+  "group": "EQ-NS",
+  "target": "Nino4",
+  "lead": 6,
+  "train_end": 2010,
+  "validation": [
+    2011,
+    2014
+  ],
+  "params": {
+    "alpha": 1000
+  },
+  "trees": null,
+  "seed": 42,
+  "training_CV_RMSE": 0.6000891235301736,
+  "training_metrics": {
+    "N": 364,
+    "ACC": 0.8446104955462123,
+    "RMSE": 0.3887344168448513,
+    "MAE": 0.3078485897732064,
+    "Bias": -6.1001265089294314e-18,
+    "StdRatio": 0.5929285444634005,
+    "PredStd": 0.3896149848786423,
+    "ObsStd": 0.6571027630846198,
+    "Slope": 0.500793671762727,
+    "MaxError": -0.6590762878384047,
+    "MinError": 0.539911361888697
+  },
+  "validation_metrics": {
+    "N": 42,
+    "ACC": 0.4742375192936381,
+    "RMSE": 0.4326073016615306,
+    "MAE": 0.35688710416379643,
+    "Bias": -0.1300880923131075,
+    "StdRatio": 0.5044819100182084,
+    "PredStd": 0.2362784527542931,
+    "ObsStd": 0.46835862309862614,
+    "Slope": 0.2392442495355515,
+    "MaxError": -0.44771910269580995,
+    "MinError": 0.1836280255992394
+  },
+  "features": 98,
+  "samples": 364,
+  "PC_counts": {
+    "eq_sst": 2,
+    "eq_taux": 8,
+    "eq_d20": 3,
+    "north": 10,
+    "south": 9
+  },
+  "plan_sha256": "df66a8826e76c9ac744fcbe819ab5e97ce2ee1e8979b22c3c838aa268a8e0ac8"
+}
